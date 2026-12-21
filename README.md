@@ -142,9 +142,9 @@ Open the local URL printed in your terminal (usually `http://127.0.0.1:7860`).
 
 ## Author
 
-**YOUR_NAME**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Live Demo: [Hugging Face Space](https://huggingface.co/spaces/YOUR_USERNAME/vit-bhopal-chatbot)
+**Aarya01p**
+- GitHub: [@YOUR_USERNAME](https://github.com/Aarya01p)
+- Live Demo: [Hugging Face Space](https://huggingface.co/spaces/Aarya01pE/vit-bhopal-chatbot)
 
 ## License
 

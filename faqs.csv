@@ -1,0 +1,351 @@
+ID,Category,Question,Answer,Keywords
+1,Admissions,What is VIT Bhopal University?,"VIT Bhopal University is a private university in Sehore district, Madhya Pradesh, and is part of the VIT group of institutions.","VIT Bhopal, university, about"
+2,Admissions,Where is VIT Bhopal located?,"VIT Bhopal University is located in Kotri Kalan, Sehore district, Madhya Pradesh, India.","location, campus, address"
+3,Admissions,How can I apply for admission to VIT Bhopal?,Candidates can apply online through the official VIT admission portal by filling out the application form and uploading the required documents. (Vellore Institute of Technology),
+4,Admissions,Which entrance exam is accepted for B.Tech admission?,Admission to B.Tech programs is primarily through the VIT Engineering Entrance Examination (VITEEE). (Vellore Institute of Technology),"VITEEE, entrance"
+5,Admissions,Is JEE Main accepted for admission?,,JEE Main
+6,Admissions,Can international students apply to VIT Bhopal?,"Yes. International, NRI, OCI and eligible foreign students can apply through the designated admission process. (VIT Admissions)","international, NRI"
+7,Admissions,What documents are required during admission?,"Candidates are generally required to submit Class X and XII mark sheets, identity proof, passport-size photographs and other documents specified during admission. (VIT Admissions)",documents
+8,Admissions,How do I know if my admission is confirmed?,"Admission is confirmed after document verification and successful payment of the required fees, subject to fulfillment of eligibility criteria. (VIT Admissions)",confirmation
+9,Admissions,Can I edit my application after submission?,,application edit
+10,Admissions,How can I track my application status?,Applicants can track their application status through the admission portal using their login credentials.,application status
+11,Admissions,Does VIT Bhopal offer scholarships?,Yes. VIT offers scholarships under various schemes based on eligibility and university policies.,scholarship
+12,Admissions,What engineering programs are available at VIT Bhopal?,"VIT Bhopal offers multiple B.Tech programs including Computer Science & Engineering, AI & ML, Bioengineering, Aerospace Engineering and several specializations. (Vellore Institute of Technology)","courses, B.Tech"
+13,Academics,What is FFCS?,"FFCS (Fully Flexible Credit System) allows students to choose courses, faculty members, class timings and prepare their own timetable subject to availability. (Vellore Institute of Technology)",FFCS
+14,Academics,What are the advantages of FFCS?,"FFCS provides flexibility in choosing faculty, course schedule, electives, interdisciplinary learning, minors, honours, and academic planning. (Vellore Institute of Technology)",FFCS benefits
+15,Academics,Can I choose my own faculty in FFCS?,"Yes. Students can choose faculty members during course registration, depending on seat availability. (VIT Blogs)",faculty selection
+16,Academics,Can I choose my class timings?,"Yes. Under FFCS, students can select available time slots while registering for courses. (Vellore Institute of Technology)",timetable
+17,Academics,Can I prepare my own timetable?,Yes. FFCS allows students to create their own timetable based on the available course and faculty options. (Vellore Institute of Technology),timetable
+18,Academics,What is VTOP?,"VTOP (VIT Online Portal) is the university portal used for course registration, attendance, results, fee payment, leave applications and other academic activities. (VIT Blogs)",VTOP
+19,Academics,How do I register for courses?,Students can register for courses through the VTOP portal during the course registration period announced by the university. (VIT Blogs),course registration
+20,Academics,Can I choose electives from other departments?,"Yes. FFCS provides opportunities to register for interdisciplinary and open elective courses, subject to eligibility and seat availability. (VIT Blogs)",electives
+21,Academics,What is the duration of a B.Tech program at VIT Bhopal?,The B.Tech program is typically completed in four academic years (eight semesters).,"B.Tech, duration"
+22,Academics,How many semesters are there in a B.Tech course?,A B.Tech program generally consists of eight semesters.,semesters
+23,Academics,What is a credit in VIT Bhopal?,"A credit represents the academic weight assigned to a course based on lectures, tutorials, practicals, or project work.",credits
+24,Academics,What is a credit-based system?,"In the credit-based system, each course carries credits, and students earn them by successfully completing the course requirements.",CBCS
+25,Academics,What is CGPA?,CGPA (Cumulative Grade Point Average) represents the overall academic performance of a student across all completed semesters.,CGPA
+26,Academics,What is SGPA?,SGPA (Semester Grade Point Average) represents a student's academic performance in a particular semester.,SGPA
+27,Academics,How is CGPA calculated?,CGPA is calculated using the weighted average of grade points earned in all completed courses based on their respective credits.,CGPA calculation
+28,Academics,How is SGPA calculated?,SGPA is calculated by dividing the total credit points earned in a semester by the total credits registered in that semester.,SGPA calculation
+29,Academics,What is the minimum CGPA required to continue studies?,,minimum CGPA
+30,Academics,Where can I check my CGPA?,Students can check their CGPA through the VTOP portal after the results are published.,"VTOP, CGPA"
+31,Academics,Where can I view my semester grades?,Semester grades are available on the VTOP portal after the declaration of results.,grades
+32,Academics,What grading system does VIT Bhopal follow?,VIT Bhopal follows a credit-based grading system where letter grades are awarded based on student performance.,grading
+33,Academics,What are letter grades?,Letter grades indicate a student's performance in a course and are converted into grade points for SGPA and CGPA calculation.,grades
+34,Academics,Can I improve my grade?,Students may improve their grades according to the academic regulations of the university.,grade improvement
+35,Academics,What happens if I fail a subject?,Students are generally required to re-register for the course as per university regulations.,backlog
+36,Academics,What is a backlog?,A backlog refers to a course that a student has not successfully completed and must clear in a future semester.,arrear
+37,Academics,How can I clear a backlog?,Students can clear backlogs by registering for the course again during eligible semesters.,backlog
+38,Academics,Can I register for a backlog during FFCS?,"Yes, subject to eligibility, course availability, and university regulations.",FFCS
+39,Academics,Can I register for extra credits?,Students may register for additional credits within the maximum credit limit prescribed by the university.,credits
+40,Academics,Is there a maximum credit limit per semester?,"Yes, students can register only up to the maximum credit limit specified by the university.",maximum credits
+41,Academics,What is an elective course?,An elective course is a subject that students can choose based on their interests or program requirements.,elective
+42,Academics,What is an open elective?,An open elective is a course offered outside the student's primary discipline.,open elective
+43,Academics,What is a programme core course?,Programme core courses are mandatory subjects required for completing a specific degree program.,core course
+44,Academics,Can I drop a registered course?,Students may drop courses during the add/drop period according to university guidelines.,drop course
+45,Academics,What is the add/drop period?,It is the period during which students can add or remove courses after registration.,add/drop
+46,Academics,Can I change faculty after registration?,Faculty changes are possible only if permitted during the add/drop period and seats are available.,faculty
+47,Academics,What happens if my preferred faculty is full?,Students need to select another available faculty or time slot.,faculty
+48,Academics,Can I register for courses without paying fees?,Students are generally required to complete fee payment before academic registration.,fees
+49,Academics,How do I access VTOP?,Students can access VTOP using their registered login credentials through the official VIT portal.,VTOP
+50,Academics,What should I do if I forget my VTOP password?,Use the 'Forgot Password' option or contact the university IT support.,password
+51,Attendance,What is the minimum attendance requirement?,Students are generally expected to maintain the minimum attendance prescribed by the university for exam eligibility.,attendance
+52,Attendance,Where can I check my attendance?,Attendance details are available on the VTOP portal.,attendance
+53,Attendance,Who updates attendance?,Attendance is updated by the course faculty through the university portal.,attendance
+54,Attendance,What should I do if my attendance is incorrect?,Inform your course faculty immediately with supporting information if applicable.,attendance
+55,Attendance,Does medical leave affect attendance?,Medical leave may be considered according to university policy and proper documentation.,medical leave
+56,Attendance,Can attendance be corrected later?,Attendance corrections are subject to verification by the faculty and university rules.,attendance correction
+57,Attendance,Will low attendance affect exam eligibility?,"Students with attendance below the prescribed requirement may not be permitted to appear for examinations, subject to university regulations.",attendance shortage
+58,Attendance,Can I monitor my attendance daily?,"Yes, students can regularly monitor attendance through the VTOP portal.",attendance
+59,Attendance,How frequently is attendance updated?,"Attendance is generally updated by faculty after classes, though the timing may vary.",attendance
+60,Attendance,Is attendance compulsory for laboratory classes?,"Yes, attendance is generally mandatory for laboratory sessions as per university regulations.",lab attendance
+61,Examinations,What is CAT?,CAT (Continuous Assessment Test) is an internal assessment conducted during the semester to evaluate students' understanding of the course.,"CAT, internal assessment"
+62,Examinations,What is FAT?,FAT (Final Assessment Test) is the end-semester examination conducted for each registered course.,"FAT, final exam"
+63,Examinations,How many CAT exams are conducted in a semester?,The number of CAT examinations is decided by the university as per the academic calendar.,CAT
+64,Examinations,What is the weightage of CAT and FAT?,,"CAT weightage, FAT weightage"
+65,Examinations,Where can I check my exam schedule?,The examination schedule is published on VTOP and through official university notifications.,exam timetable
+66,Examinations,When are CAT exams conducted?,CAT examinations are conducted according to the academic calendar released by the university.,CAT dates
+67,Examinations,When are FAT exams conducted?,FAT examinations are conducted at the end of each semester as per the academic calendar.,FAT dates
+68,Examinations,How do I download my hall ticket?,Hall tickets can usually be downloaded through the VTOP portal before the commencement of examinations.,hall ticket
+69,Examinations,Is a hall ticket mandatory for exams?,Yes. Students are generally required to carry their hall ticket and valid student ID card.,admit card
+70,Examinations,What documents should I carry to the exam?,"Students should carry their hall ticket, student ID card, and any other items permitted by the university.",exam documents
+71,Examinations,What happens if I miss a CAT exam?,Students should contact their faculty or academic office. Makeup policies depend on university regulations.,missed CAT
+72,Examinations,What happens if I miss the FAT exam?,,missed FAT
+73,Examinations,Is there a makeup examination?,Makeup examinations may be conducted according to university regulations for eligible students.,makeup exam
+74,Examinations,How do I apply for a makeup exam?,,makeup application
+75,Examinations,What is the passing criteria for a course?,,pass marks
+76,Examinations,Can I improve my marks after the exam?,Grade improvement opportunities are subject to university regulations.,improvement
+77,Examinations,Can I apply for revaluation?,Yes. Students can apply for revaluation within the deadline announced by the university.,revaluation
+78,Examinations,How do I apply for revaluation?,Revaluation applications can be submitted through the process notified by the university after results are announced.,revaluation process
+79,Examinations,Is there a fee for revaluation?,,revaluation fee
+80,Examinations,When are semester results declared?,Semester results are generally published on VTOP after the evaluation process is completed.,results
+81,Results,Where can I check my semester results?,Students can check their semester results on the VTOP portal using their login credentials.,result
+82,Results,How do I download my grade sheet?,Grade sheets can usually be downloaded from the VTOP portal after the declaration of results.,grade sheet
+83,Results,Can I get a printed marksheet?,Printed marksheets are issued according to university procedures.,marksheet
+84,Results,What should I do if my result is incorrect?,Contact the Controller of Examinations or the academic office immediately for clarification.,incorrect result
+85,Results,How can I calculate my SGPA?,SGPA is calculated by dividing the total credit points earned by the total credits registered in the semester.,SGPA
+86,Results,Does a backlog affect my CGPA?,Yes. Backlogs may affect your academic progress and CGPA until they are cleared.,backlog
+87,Results,Can I download previous semester results?,Previous semester results are generally available through the student portal.,old results
+88,Registration,What is course registration?,Course registration is the process of selecting subjects for the upcoming semester through VTOP.,registration
+89,Registration,When does course registration begin?,Course registration dates are announced in the academic calendar and on VTOP.,registration dates
+90,Registration,Can I register after the deadline?,Late registration is subject to university approval and applicable rules.,late registration
+91,Registration,What happens if I don't register for courses?,Students who fail to register may not be able to attend classes for that semester.,registration
+92,Registration,Can I change my registered courses?,"Yes. Students can modify their registrations during the add/drop period, subject to availability.",add drop
+93,Registration,What is the add/drop period?,It is the period during which students can add or remove registered courses.,add drop
+94,Registration,Can I register for a course that has prerequisites?,"Yes, provided you have successfully completed the prerequisite courses.",prerequisite
+95,Registration,What happens if I fail a prerequisite course?,Students generally cannot register for dependent courses until the prerequisite is cleared.,prerequisite
+96,Registration,Can I repeat a course to improve my grade?,Grade improvement policies are governed by university academic regulations.,repeat course
+97,Registration,What should I do if a course is full during registration?,You may select another faculty or wait for available seats during the registration process.,full course
+98,Registration,Can I register for courses from another department?,Students may register for open electives or interdisciplinary courses subject to eligibility and seat availability.,open elective
+99,Registration,How do I know whether my registration is successful?,Registered courses can be viewed in your VTOP account after successful registration.,registration status
+100,Registration,Where can I get help if I face issues during registration?,"Contact your School Office, Faculty Advisor, or the university IT Helpdesk for assistance.",registration help
+101,Hostel,How can I apply for hostel accommodation?,Hostel accommodation can be applied for through the official admission or hostel portal during the hostel registration period.,"hostel, application"
+102,Hostel,Is staying in the hostel compulsory?,Hostel accommodation depends on the university's admission and residential policies.,hostel
+103,Hostel,What types of hostel rooms are available?,VIT Bhopal offers different room types based on availability and the options announced during hostel allocation.,room types
+104,Hostel,How are hostel rooms allotted?,Rooms are allotted according to the university's hostel allocation process and availability.,allotment
+105,Hostel,Can I choose my roommate?,Roommate selection depends on the hostel allocation policy and availability.,roommate
+106,Hostel,Can I change my hostel room?,Room changes may be allowed with approval from the hostel administration.,room change
+107,Hostel,What documents are required during hostel check-in?,"Students generally need their admission documents, ID card, hostel allotment letter, and fee payment receipt.",hostel documents
+108,Hostel,When should I report to the hostel?,Students should report on the dates announced by the university before the commencement of classes.,reporting
+109,Hostel,Are parents allowed inside the hostel?,Parents and guardians may be allowed during designated visiting hours as per hostel rules.,visitors
+110,Hostel,Are visitors allowed in hostel rooms?,Visitors are generally permitted only according to hostel regulations and visiting hours.,visitors
+111,Hostel,What are the hostel entry and exit timings?,Students should follow the hostel timings prescribed by the university.,hostel timings
+112,Hostel,Is there a curfew in the hostel?,"Yes, students are expected to follow the hostel curfew timings as notified by the hostel administration.",curfew
+113,Hostel,How do I report hostel maintenance issues?,Students can report maintenance issues to the hostel office or through the designated complaint system.,maintenance
+114,Hostel,What should I do if electrical appliances stop working?,Report the issue to the hostel maintenance team for inspection and repair.,maintenance
+115,Hostel,Can I keep personal electrical appliances in my room?,Only appliances permitted by hostel regulations may be used inside the hostel.,appliances
+116,Hostel,Is cooking allowed inside hostel rooms?,Cooking inside hostel rooms is generally prohibited for safety reasons.,cooking
+117,Hostel,Are refrigerators allowed in hostel rooms?,This depends on hostel regulations.,refrigerator
+118,Hostel,Can I stay in the hostel during semester breaks?,Students should refer to hostel notifications regarding vacation stay.,vacation
+119,Hostel,How do I vacate my hostel room?,Students should complete the checkout process and obtain clearance from the hostel office.,checkout
+120,Hostel,What happens if hostel property is damaged?,Students may be required to pay charges for any damage caused to hostel property.,hostel rules
+121,Mess,Is hostel mess compulsory?,Students residing in the hostel are generally required to follow the mess policy prescribed by the university.,mess
+122,Mess,What are the mess timings?,Mess timings are displayed in the dining hall and communicated by the hostel administration.,mess timing
+123,Mess,Is vegetarian food available?,"Yes, vegetarian meals are available in the hostel mess.",vegetarian
+124,Mess,Is non-vegetarian food served?,Non-vegetarian food availability depends on the mess menu and university policy.,non veg
+125,Mess,Can I change my mess preference?,Changes may be allowed according to hostel regulations.,mess
+126,Mess,What should I do if I have food allergies?,Inform the hostel administration or mess authorities regarding your dietary requirements.,allergies
+127,Mess,How can I report food quality issues?,Students can report concerns directly to the mess manager or hostel administration.,complaint
+128,Mess,Are special meals provided during festivals?,Special meals may be arranged during major festivals.,festival
+129,Mess,Can day scholars use the hostel mess?,Availability depends on university policy.,day scholar
+130,Mess,Is drinking water available throughout the hostel?,"Yes, purified drinking water is generally available in hostel premises.",water
+131,Laundry,Is laundry service available on campus?,"Yes, laundry facilities are available for hostel students.",laundry
+132,Laundry,How do I use the laundry service?,Students should follow the instructions provided by the laundry service on campus.,laundry
+133,Laundry,Is laundry free?,Laundry charges depend on the university's service provider and package.,charges
+134,Laundry,How often can I give clothes for washing?,This depends on the laundry service schedule.,laundry
+135,Laundry,What should I do if my clothes are lost?,Report the issue immediately to the laundry service provider.,lost clothes
+136,Wi-Fi,Is Wi-Fi available on campus?,"Yes, Wi-Fi is available across the academic blocks and hostel areas.",WiFi
+137,Wi-Fi,How do I connect to campus Wi-Fi?,Students can log in using their university credentials.,WiFi login
+138,Wi-Fi,My Wi-Fi is not working. What should I do?,Restart your device and contact the IT Helpdesk if the issue persists.,internet
+139,Wi-Fi,Is Wi-Fi available in hostel rooms?,"Yes, Wi-Fi connectivity is generally available in hostel areas.",hostel WiFi
+140,Wi-Fi,Can I use multiple devices on campus Wi-Fi?,Device access depends on university network policies.,devices
+141,Transport,Does VIT Bhopal provide bus facilities?,"Yes, transportation facilities are available for eligible students.",bus
+142,Transport,How do I apply for the college bus?,Students can apply through the transport office according to university guidelines.,bus
+143,Transport,Where can I find bus timings?,Bus schedules are shared by the transport office.,bus timing
+144,Transport,Can I change my bus route?,Route changes are subject to availability and approval.,route
+145,Transport,Whom should I contact for transport issues?,Contact the university transport office.,transport
+146,Medical,Is there a medical centre on campus?,"Yes, VIT Bhopal has a medical facility for students.",medical
+147,Medical,What should I do in a medical emergency?,Immediately contact the campus medical centre or security office.,emergency
+148,Medical,Is an ambulance available on campus?,Emergency medical assistance is available through the university medical services.,ambulance
+149,Security,Is campus security available 24×7?,"Yes, security personnel are available on campus to ensure student safety.",security
+150,Security,Whom should I contact if I lose my ID card?,Report the loss to the Student Affairs Office or the concerned university department immediately.,ID card
+151,Placements,Does VIT Bhopal have a placement cell?,"Yes. VIT Bhopal has a dedicated Career Development Centre (CDC) that manages internships, placements, and career guidance activities.","placement, CDC"
+152,Placements,What is the Career Development Centre (CDC)?,"The Career Development Centre (CDC) is responsible for training students, coordinating internships, and managing campus placements.",CDC
+153,Placements,When do placement activities begin?,"Placement activities generally begin in the pre-final and final years, depending on company requirements and university schedules.",placement
+154,Placements,Who is eligible for campus placements?,Eligibility depends on the recruiting company's criteria and the university's placement policy.,eligibility
+155,Placements,Is there a minimum CGPA requirement for placements?,The minimum CGPA requirement varies from company to company.,CGPA
+156,Placements,Can students with backlogs sit for placements?,Eligibility for students with backlogs depends on the recruiting company's requirements.,backlog
+157,Placements,How do I register for placements?,Students can register through the placement portal or as instructed by the Career Development Centre.,registration
+158,Placements,Is placement registration compulsory?,Registration is mandatory for students who wish to participate in campus placements.,registration
+159,Placements,Is placement training provided by the university?,"Yes. The university conducts placement training sessions including aptitude, coding, communication, and interview preparation.",training
+160,Placements,Does VIT Bhopal provide aptitude training?,"Yes, aptitude training is provided as part of placement preparation.",aptitude
+161,Placements,Are coding classes conducted for placements?,"Yes, coding practice sessions and technical training are organized for eligible students.",coding
+162,Placements,Does the university conduct mock interviews?,"Yes, mock interviews are conducted to prepare students for recruitment processes.",interview
+163,Placements,Are soft skills training sessions conducted?,"Yes, communication skills, group discussions, and personality development sessions are organized.",soft skills
+164,Placements,What is a dream offer?,A dream offer generally refers to a placement offer meeting the criteria defined under the university's placement policy.,dream offer
+165,Placements,What is a super dream offer?,A super dream offer generally refers to a high-package placement as defined by the university's placement policy.,super dream
+166,Placements,Can I sit for multiple companies?,Participation in multiple recruitment drives depends on the placement policy and previous offers received.,companies
+167,Placements,Can I reject a placement offer?,Students should follow the placement policy regarding acceptance or rejection of offers.,offer
+168,Placements,What is a PPO?,"PPO stands for Pre-Placement Offer, which is a job offer extended after a successful internship.",PPO
+169,Placements,What is an internship?,An internship is a short-term industry experience that helps students gain practical knowledge and professional skills.,internship
+170,Placements,Is internship compulsory?,Internship requirements depend on the academic curriculum of the program.,internship
+171,Placements,How do I apply for internships?,"Students can apply through the CDC, company portals, or other approved internship platforms.",internship
+172,Placements,Does VIT Bhopal help students get internships?,"Yes, the Career Development Centre assists students by sharing internship opportunities and coordinating with recruiters.",internship
+173,Placements,Can I do an off-campus internship?,"Yes, subject to university approval and academic regulations where applicable.",internship
+174,Placements,What documents are required for internships?,"Companies may require a resume, academic transcripts, ID card, and other documents as specified.",documents
+175,Placements,How do I prepare my resume?,"Students should prepare a professional resume highlighting education, projects, technical skills, certifications, and achievements.",resume
+176,Placements,Does the university review resumes?,Resume review sessions may be conducted by the CDC or placement trainers.,resume
+177,Placements,What should I include in my resume?,"Include education, skills, projects, internships, certifications, achievements, and contact information.",resume
+178,Placements,Can first-year students attend placement training?,Some career development activities may be available to junior students.,training
+179,Placements,How can I improve my placement chances?,"Focus on maintaining a good CGPA, improving coding skills, communication, projects, internships, and certifications.",preparation
+180,Placements,Which companies visit VIT Bhopal for placements?,Various national and multinational companies visit every year. The list changes annually and is published by the university.,recruiters
+181,Placements,Are product-based companies invited for placements?,"Yes, product-based companies participate based on their recruitment plans.",product companies
+182,Placements,Are service-based companies invited for placements?,"Yes, several service-based companies recruit students from VIT Bhopal.",service companies
+183,Placements,How do companies shortlist candidates?,"Shortlisting is based on company-specific criteria such as CGPA, skills, aptitude tests, and resumes.",shortlist
+184,Placements,What is an aptitude round?,"It is an assessment that evaluates logical reasoning, quantitative aptitude, and verbal ability.",aptitude
+185,Placements,What is an online assessment?,"It is an online test that may include aptitude, coding, and technical questions.",assessment
+186,Placements,What is a coding round?,A coding round evaluates programming and problem-solving skills through coding challenges.,coding
+187,Placements,What is a technical interview?,"A technical interview assesses knowledge of programming, core subjects, projects, and problem-solving.",interview
+188,Placements,What is an HR interview?,"An HR interview evaluates communication, personality, career goals, and cultural fit.",HR
+189,Placements,What should I wear for placement interviews?,Students are expected to wear formal attire during interviews unless otherwise instructed.,dress code
+190,Placements,Does the university conduct group discussions?,Group discussion practice sessions may be organized during placement training.,GD
+191,Placements,Can higher studies affect placements?,Students planning higher studies should consult the CDC regarding placement participation policies.,higher studies
+192,Placements,Can I participate in placements after receiving one offer?,Participation depends on the university's placement policy and the category of the offer received.,offer
+193,Placements,What happens if I skip an interview after registering?,Students should inform the CDC and follow the placement policy.,interview
+194,Placements,Can alumni help students with placements?,"Yes, alumni often contribute through mentorship, referrals, webinars, and career guidance.",alumni
+195,Placements,Does VIT Bhopal organize career guidance sessions?,"Yes, career guidance sessions are organized throughout the academic year.",career
+196,Placements,Does VIT Bhopal organize hackathons?,"Yes, students are encouraged to participate in hackathons organized by the university and external organizations.",hackathon
+197,Placements,Are certification courses useful for placements?,"Yes, certifications help strengthen technical knowledge and improve employability.",certifications
+198,Placements,Does project work matter during placements?,"Yes, recruiters often evaluate academic and personal projects during interviews.",projects
+199,Placements,How can I contact the Career Development Centre?,Students can contact the CDC through the official university website or campus office.,contact
+200,Placements,Where can I find placement updates?,"Placement announcements are shared through the official placement portal, email, and university communication channels.",updates
+201,Library,Where is the library located?,The university library is located within the academic block. Students can refer to the campus map or university website for the exact location.,library
+202,Library,What are the library timings?,Library timings are announced by the university and may vary during examinations and holidays.,library timing
+203,Library,Can I borrow books from the library?,"Yes, eligible students can borrow books according to the library borrowing policy.",books
+204,Library,How many books can I borrow at a time?,The borrowing limit depends on the library policy and student category.,borrow
+205,Library,How long can I keep a borrowed book?,The loan period is specified by the university library.,due date
+206,Library,Can I renew a borrowed book?,"Yes, books can usually be renewed if they have not been reserved by another user.",renewal
+207,Library,What happens if I return a book late?,Late returns may attract a fine according to library rules.,fine
+208,Library,What should I do if I lose a library book?,Report the loss immediately to the library staff. Replacement or payment may be required.,lost book
+209,Library,Does the library provide digital resources?,"Yes, students can access digital resources such as e-books, journals, and databases provided by the university.",digital library
+210,Library,Can I access the digital library from home?,Access depends on university policies and authentication requirements.,e-library
+211,Library,Is Wi-Fi available in the library?,"Yes, Wi-Fi is generally available in the library for academic use.",Wi-Fi
+212,Library,Are study rooms available in the library?,Study spaces are available subject to library facilities and rules.,study room
+213,Student Services,How do I apply for a bonafide certificate?,Students can apply through the university portal or the concerned administrative office.,bonafide
+214,Student Services,How do I get my transcript?,Students can request transcripts by following the procedure prescribed by the university.,transcript
+215,Student Services,How can I obtain a migration certificate?,Migration certificates are issued upon request after fulfilling university requirements.,migration
+216,Student Services,How do I apply for a provisional degree certificate?,Eligible students can apply through the examination or administrative office.,provisional certificate
+217,Student Services,How do I request duplicate documents?,Submit an application along with the required supporting documents and applicable fees.,duplicate
+218,Student Services,What should I do if my name is incorrect in university records?,Contact the Student Affairs Office with valid supporting documents for correction.,name correction
+219,Student Services,How can I update my mobile number or email?,"Students can update their contact information through VTOP or the concerned office, if permitted.",contact details
+220,Student Services,How do I apply for an education loan certificate?,Students can request the required certificate from the administrative office.,education loan
+221,ID Card,How do I get my student ID card?,Student ID cards are issued after admission and enrollment are completed.,ID card
+222,ID Card,What should I do if I lose my ID card?,Report the loss immediately and apply for a duplicate ID card through the concerned office.,lost ID
+223,ID Card,Is it compulsory to carry the ID card?,"Yes, students should carry their ID card while on campus.",ID
+224,ID Card,How do I apply for a duplicate ID card?,Submit an application to the designated office and complete the required formalities.,duplicate ID
+225,ERP/VTOP,What is VTOP used for?,"VTOP is the student portal used for academics, attendance, results, fee payments, and course registration.",VTOP
+226,ERP/VTOP,Can I pay my fees through VTOP?,"Yes, fee payment facilities are available through the VTOP portal.",fee payment
+227,ERP/VTOP,Can I download my fee receipt from VTOP?,"Yes, fee receipts can generally be downloaded after successful payment.",receipt
+228,ERP/VTOP,Can I view my timetable on VTOP?,"Yes, students can view their class timetable through the VTOP portal.",timetable
+229,ERP/VTOP,Can I view faculty details on VTOP?,"Yes, faculty information for registered courses is available in VTOP.",faculty
+230,ERP/VTOP,Can parents access VTOP?,Parent access depends on the university's parent portal policies.,parent portal
+231,Scholarships,Does VIT Bhopal provide scholarships?,"Yes, scholarships are offered under various categories subject to eligibility and university policies.",scholarship
+232,Scholarships,How do I apply for a scholarship?,Students should apply according to the instructions issued by the university or scholarship provider.,scholarship
+233,Scholarships,Are government scholarships accepted?,"Yes, eligible students may apply for government scholarships following the prescribed procedure.",government scholarship
+234,Scholarships,What documents are required for scholarships?,Required documents vary depending on the scholarship scheme.,documents
+235,Scholarships,Can I renew my scholarship every year?,Scholarship renewal depends on the scheme's eligibility criteria and academic performance.,renewal
+236,NPTEL,Does VIT Bhopal encourage NPTEL courses?,"Yes, students are encouraged to take NPTEL and other recognized online certification courses.",NPTEL
+237,NPTEL,Can NPTEL courses earn academic credit?,Credit transfer depends on university regulations and course eligibility.,credits
+238,NPTEL,How do I register for an NPTEL course?,Students can register through the official NPTEL website during the enrollment period.,registration
+239,Clubs,Are there technical clubs at VIT Bhopal?,"Yes, VIT Bhopal has various technical, cultural, and professional student clubs and chapters.",clubs
+240,Clubs,How can I join a student club?,Students can join clubs through recruitment drives or by contacting the respective club coordinators.,join club
+241,Clubs,Can first-year students join clubs?,"Yes, first-year students are encouraged to participate in clubs and student activities.",freshmen
+242,Clubs,What types of clubs are available?,"The university offers technical, cultural, literary, entrepreneurship, coding, robotics, dance, music, and sports clubs.",student clubs
+243,Events,Does VIT Bhopal organize technical events?,"Yes, technical events, workshops, hackathons, and seminars are organized throughout the academic year.",technical events
+244,Events,How can I register for university events?,Event registration is generally conducted through official event portals or announcements.,event registration
+245,Events,Are hackathons conducted on campus?,"Yes, students are encouraged to participate in university and external hackathons.",hackathon
+246,Events,Are cultural festivals organized at VIT Bhopal?,"Yes, cultural festivals and student events are organized regularly by the university.",cultural fest
+247,Sports,Does VIT Bhopal have sports facilities?,"Yes, the university provides various indoor and outdoor sports facilities for students.",sports
+248,Sports,Can I participate in university sports teams?,"Yes, eligible students can participate in trials and represent the university.",sports team
+249,Campus Facilities,Is there an ATM on campus?,"Banking and ATM facilities are available on or near the campus, subject to current campus infrastructure.",ATM
+250,Campus Facilities,Are there cafeterias on campus?,"Yes, VIT Bhopal has cafeterias and food outlets serving students and staff.",cafeteria
+251,Fees,How can I pay my semester fees?,Semester fees can be paid through the VTOP portal or other payment methods notified by the university.,"semester fee, payment"
+252,Fees,Can I pay my fees online?,"Yes, online fee payment is available through the official student portal.",online payment
+253,Fees,What payment methods are accepted?,Accepted payment methods are displayed on the payment portal during fee payment.,payment methods
+254,Fees,Can I pay my fees in installments?,Fee installment options depend on university policies and approvals.,installment
+255,Fees,What happens if I miss the fee payment deadline?,Students may be subject to late fees or other actions as per university regulations.,late fee
+256,Fees,Is there a late fee for delayed payment?,A late fee may be applicable if the payment is made after the prescribed deadline.,penalty
+257,Fees,How can I download my fee receipt?,Fee receipts can be downloaded from the VTOP payment section after successful payment.,receipt
+258,Fees,My payment was deducted but not updated. What should I do?,Contact the Accounts Office with your payment reference number for assistance.,payment failed
+259,Fees,Can I get a refund if I withdraw my admission?,Refunds are processed according to the university's refund policy.,refund
+260,Fees,Who should I contact for fee-related issues?,Contact the Accounts Office or Finance Department of the university.,accounts
+261,Student Services,How do I apply for leave from classes?,Students should submit leave requests according to the procedure prescribed by the university or faculty.,leave
+262,Student Services,Can I apply for medical leave?,"Yes, valid medical documents may be required to support the leave application.",medical leave
+263,Student Services,How do I inform faculty about my absence?,Inform your faculty through the approved communication channel or as instructed by your school.,absence
+264,Student Services,What documents are needed for medical leave?,Medical certificates or hospital records may be required.,medical certificate
+265,Student Services,Does medical leave automatically increase attendance?,Attendance consideration depends on university regulations and faculty approval.,attendance
+266,Student Services,Can I take leave for internships or competitions?,Such leave is subject to university approval and academic requirements.,internship leave
+267,Discipline,What is the university's code of conduct?,Students are expected to follow the academic and disciplinary regulations prescribed by the university.,conduct
+268,Discipline,Is ragging prohibited on campus?,"Yes, VIT Bhopal follows a strict anti-ragging policy.",anti-ragging
+269,Discipline,What should I do if I experience ragging?,"Immediately report the incident to the Anti-Ragging Committee, hostel authorities, or Student Affairs Office.",complaint
+270,Discipline,Does the university have an Anti-Ragging Committee?,"Yes, the university has committees to prevent and address ragging-related complaints.",committee
+271,Discipline,Is smoking allowed on campus?,"No, smoking is generally prohibited in university premises.",smoking
+272,Discipline,Is alcohol allowed inside the campus?,"No, possession or consumption of alcohol is generally prohibited on campus.",alcohol
+273,Discipline,Can students bring outsiders into the hostel?,Visitors must follow the university's visitor policy and hostel regulations.,visitors
+274,Discipline,What happens if a student violates hostel rules?,Appropriate disciplinary action may be taken according to university regulations.,hostel rules
+275,Discipline,What disciplinary action can be taken against students?,Disciplinary measures depend on the nature of the violation and university regulations.,discipline
+276,Discipline,Is the campus monitored by CCTV?,"Yes, CCTV surveillance is generally used to enhance campus security.",CCTV
+277,Discipline,Can I organize an event on campus?,"Yes, subject to approval from the concerned university authorities.",event
+278,Discipline,Do I need permission to organize a workshop?,"Yes, prior approval from the concerned department or university authority is generally required.",workshop
+279,Discipline,Are student protests allowed on campus?,Student activities are governed by university rules and applicable regulations.,protests
+280,Discipline,Can I display posters on campus?,"Posters may only be displayed in designated areas with permission, if required.",posters
+281,Academic Regulations,What is the academic calendar?,"The academic calendar contains important dates such as registration, examinations, holidays, and semester schedules.",calendar
+282,Academic Regulations,Where can I download the academic calendar?,The academic calendar is published on the official university website and student portal.,download
+283,Academic Regulations,When does the odd semester begin?,Refer to the latest academic calendar for the official semester commencement date.,odd semester
+284,Academic Regulations,When does the even semester begin?,Refer to the latest academic calendar for the official semester commencement date.,even semester
+285,Academic Regulations,What are university working hours?,Working hours vary by office and department.,office hours
+286,Academic Regulations,How many credits should I complete to graduate?,Graduation credit requirements depend on the academic program and regulations.,graduation
+287,Academic Regulations,Can I complete my degree early?,Early graduation depends on academic regulations and completion of required credits.,early graduation
+288,Academic Regulations,What is the maximum duration to complete a degree?,Students should complete their degree within the maximum duration specified by university regulations.,duration
+289,Academic Regulations,Can I take a semester break?,Semester breaks may be permitted under specific conditions and university approval.,break
+290,Academic Regulations,What is a semester withdrawal?,Semester withdrawal allows eligible students to temporarily discontinue studies following university regulations.,withdrawal
+291,Academic Regulations,Can I discontinue my studies temporarily?,Temporary discontinuation is subject to university policies and approval.,discontinue
+292,Academic Regulations,Can I transfer to another branch?,"Branch change opportunities depend on university rules, eligibility, and seat availability.",branch change
+293,Academic Regulations,Can I transfer to another VIT campus?,Campus transfer policies are governed by the university and may be subject to eligibility criteria.,campus transfer
+294,Academic Regulations,Can I pursue a minor degree?,"Yes, students may pursue a minor degree subject to university regulations and eligibility.",minor
+295,Academic Regulations,What is an honours degree?,An honours degree allows eligible students to study additional advanced courses in their discipline.,honours
+296,Academic Regulations,Can I pursue both honours and minor?,Eligibility depends on the academic regulations applicable to your program.,honours
+297,Academic Regulations,What are open electives?,Open electives are courses offered outside a student's primary discipline.,electives
+298,Academic Regulations,Can I audit a course?,Course auditing depends on university regulations and course availability.,audit
+299,Academic Regulations,What is a prerequisite course?,A prerequisite course must generally be completed before registering for certain advanced courses.,prerequisite
+300,Academic Regulations,Where can I read the academic regulations?,The latest academic regulations are available on the official VIT website and student portal.,regulations
+301,Faculty,How can I contact my faculty?,Students can contact faculty members through their official university email or during office hours.,"faculty, email"
+302,Faculty,Where can I find my faculty's email address?,Faculty contact details are available on the university website or VTOP.,faculty email
+303,Faculty,Can I meet my faculty outside class hours?,"Yes, students can meet faculty members during their office hours or by prior appointment.",office hours
+304,Faculty,What are faculty office hours?,Office hours are decided by individual faculty members and communicated to students.,office hours
+305,Faculty,How do I contact my Faculty Advisor?,Students can contact their Faculty Advisor through university email or during advising hours.,FA
+306,Faculty,What is the role of a Faculty Advisor?,"A Faculty Advisor guides students on academics, registration, attendance, and academic planning.",faculty advisor
+307,Faculty,Can my Faculty Advisor help with course registration?,"Yes, Faculty Advisors assist students with course registration and academic planning.",registration
+308,Faculty,What should I do if I have an issue with a faculty member?,"Students should first discuss the issue respectfully with the faculty member. If unresolved, they may approach the Head of the School or the concerned academic authority.",complaint
+309,Faculty,Who is the Head of my School?,Details of the Head of School are available on the official university website.,HOD
+310,Faculty,Can I request a change of faculty?,Faculty changes are possible only during the add/drop period and subject to availability.,change faculty
+311,Projects,Is a final-year project compulsory?,"Yes, final-year students are generally required to complete a project as part of the curriculum.",project
+312,Projects,Can I do my final-year project in a company?,Industry-sponsored projects may be allowed subject to university approval.,industry project
+313,Projects,Can I choose my own project topic?,"Yes, subject to approval from the project guide and department.",project topic
+314,Projects,How do I choose a project guide?,Project guides are assigned or selected according to department guidelines.,guide
+315,Projects,Can I work on interdisciplinary projects?,"Yes, interdisciplinary projects may be allowed with the approval of the concerned departments.",interdisciplinary
+316,Projects,How many students can be in one project team?,Team size depends on department guidelines and project requirements.,team
+317,Projects,Can I change my project guide?,Changes require approval from the department and may be allowed only under specific circumstances.,guide
+318,Projects,How is the final-year project evaluated?,"Evaluation is based on project reviews, reports, presentations, demonstrations, and viva voce according to university guidelines.",evaluation
+319,Projects,Is plagiarism checked in project reports?,"Yes, project reports are generally checked for plagiarism before submission.",plagiarism
+320,Projects,What plagiarism percentage is acceptable?,The acceptable similarity index is determined by university guidelines.,plagiarism
+321,Research,Can undergraduate students participate in research?,"Yes, undergraduate students are encouraged to participate in research activities under faculty guidance.",research
+322,Research,How can I join a research project?,Students can approach faculty members working in their area of interest.,research
+323,Research,Does VIT Bhopal encourage research?,"Yes, the university encourages research, innovation, publications, and funded projects.",innovation
+324,Research,Can students publish research papers?,"Yes, students are encouraged to publish research work in reputed journals and conferences.",publication
+325,Research,Are research internships available?,Research internship opportunities may be available through faculty members and research centers.,internship
+326,Research,Does the university organize research workshops?,"Yes, workshops, seminars, and conferences are organized regularly.",workshop
+327,Research,Can I present papers at conferences?,"Yes, students are encouraged to present their work at conferences with faculty guidance.",conference
+328,Research,Does VIT Bhopal provide funding for research?,Funding opportunities depend on university schemes and sponsored projects.,funding
+329,Research,What is IPR?,"IPR (Intellectual Property Rights) refers to the legal protection of inventions, designs, patents, and creative works.",IPR
+330,Research,Can students apply for patents?,"Yes, students can file patents with support from faculty and the university's innovation ecosystem.",patent
+331,Innovation,Does VIT Bhopal have an Innovation Cell?,"Yes, the university promotes innovation and entrepreneurship through dedicated initiatives.",innovation
+332,Innovation,Does the university have incubation facilities?,"Yes, startup and incubation support may be available through university initiatives.",incubation
+333,Innovation,Can students start a startup while studying?,"Yes, students are encouraged to pursue entrepreneurship while balancing academic responsibilities.",startup
+334,Innovation,Does the university organize hackathons?,"Yes, hackathons are organized to encourage innovation and problem-solving.",hackathon
+335,Innovation,Can I participate in national hackathons?,"Yes, students are encouraged to participate in national and international competitions.",hackathon
+336,Innovation,Does VIT Bhopal organize coding competitions?,"Yes, coding contests are organized by departments and student clubs.",coding
+337,Innovation,Can I join coding clubs?,"Yes, students can join coding and technical clubs through club recruitment drives.",coding club
+338,Innovation,Does VIT Bhopal have robotics clubs?,"Yes, students can participate in robotics and engineering clubs, depending on current club offerings.",robotics
+339,Innovation,What technical events are conducted every year?,"The university hosts workshops, coding contests, hackathons, seminars, and technical festivals throughout the academic year.",events
+340,Innovation,How do I register for hackathons?,Registration details are announced through university communication channels or the event organizers.,hackathon
+341,Laboratories,Are computer labs available on campus?,"Yes, the university provides computer laboratories equipped for academic and practical sessions.",labs
+342,Laboratories,Can students access labs after class hours?,Access depends on department rules and faculty approval.,lab
+343,Laboratories,Is internet available in laboratories?,"Yes, academic laboratories generally have internet connectivity for educational purposes.",internet
+344,Laboratories,Can I use laboratory computers for personal work?,Laboratory computers should primarily be used for academic purposes.,computer lab
+345,Laboratories,What should I do if laboratory equipment is damaged?,Immediately inform the laboratory instructor or technician.,equipment
+346,Laboratories,Are laboratory manuals available online?,"Laboratory manuals may be provided through VTOP, LMS, or the respective department.",manuals
+347,Laboratories,Is attendance compulsory for lab sessions?,"Yes, attendance is generally mandatory for laboratory classes.",lab attendance
+348,Laboratories,What should I bring to laboratory classes?,"Students should carry their laboratory record, required materials, and ID card as instructed by the faculty.",lab
+349,Laboratories,Are safety rules followed in laboratories?,"Yes, students are expected to follow all laboratory safety guidelines and instructions.",safety
+350,Laboratories,Can I repeat a lab experiment if I miss it?,Repeat experiments are subject to faculty approval and laboratory schedules.,missed lab
